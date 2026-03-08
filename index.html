@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Venta y tasación de vehículos embargados. Expertos en compra de coches embargados en toda España. Obtén la mejor valoración para tu vehículo.">
+  <meta name="keywords"
+    content="vehículos embargados, coches embargados, tasación vehículos, compra coches, vender coche embargado, España">
+  <title>Vehículos de Embargo - Compra y Tasación de Coches Embargados</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/images/logo.png">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.vehiculosdeembargo.com">
+
+  <style>
+    /* Estilo para la navegación fluida */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Espacio para compensar el menú fijo */
+    .section-anchor {
+      display: block;
+      position: relative;
+      top: -100px;
+      visibility: hidden;
+    }
+
+    /* Estilo para los íconos del menú */
+    .nav-icon {
+      font-weight: bold;
+      margin-right: 8px;
+    }
+    /* Hover navbar avant scroll */
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #00ADB5 !important;
+}
+
+/* Hover navbar scrolled */
+.navbar-scrolled .navbar-nav .nav-link:hover {
+    color: #00ADB5 !important;
+}
+.process-section {
+    position: relative;
+    background: linear-gradient(
+        rgba(34, 40, 49, 0.92),
+        rgba(34, 40, 49, 0.95)
+    ),
+    url('assets/images/BG.jpg') center center/cover no-repeat fixed;
+    color: #EEEEEE;
+    padding: 100px 0;
+}
+
+/* Titles inside process section */
+.process-section h2,
+.process-section h5 {
+    color: #EEEEEE;
+}
+
+/* Paragraphs */
+.process-section p {
+    color: rgba(238, 238, 238, 0.85);
+}
+
+/* Icons images brightness correction */
+.process-section img {
+    filter: brightness(0) saturate(100%) invert(85%);
+}
+.faq-section {
+    background: linear-gradient(
+         rgba(34, 40, 49, 0.92),
+        rgba(34, 40, 49, 0.95)
+    ),
+    url('assets/images/car-bg.jpg') center center/cover no-repeat fixed;
+    padding: 100px 0;
+    position: relative;
+}
+.callback-section {
+    background: linear-gradient(
+        135deg,
+        #22283186 0%,
+        #393E46 50%,
+        #00acb57e 100%
+    ),    url('assets/images/cars-bg-parallax.jpg') center center/cover no-repeat fixed;
+;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Assurer que les deux colonnes sont dans le même frame */
+.callback-section .row {
+    margin: 0;
+    align-items: stretch;
+}
+
+/* Colonne gauche */
+.callback-section .col-lg-6:first-child {
+    background: rgba(238, 238, 238, 0.04);
+    backdrop-filter: blur(12px);
+}
+
+/* Colonne droite image */
+.callback-image {
+    min-height: 100%;
+}
+/* Icônes normales */
+.reasons-icon {
+    transition: transform 0.6s ease;
+    display: inline-block;
+}
+
+/* Animation 360° uniquement au hover */
+.contact-hero .col-md-4:hover .reasons-icon {
+    transform: rotateY(360deg) scale(1.2);
+}
+/* Background image pour contact form section */
+.contact-form-section {
+    position: relative;
+    background: 
+        linear-gradient(
+            rgba(34, 40, 49, 0.9),
+            rgba(57, 62, 70, 0.95)
+        ),
+        url('assets/images/cars-bg-parallax.jpg') center center/cover no-repeat fixed;
+
+    padding: 100px 0;
+    color: #EEEEEE;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ======= Barra Superior (Contacto & CTA) ======= -->
+
+
+  <!-- ======= Navegación Principal ======= -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#inicio">
+        <img src="assets/images/logo.png" alt="Vehículos de Embargo">
+      </a>
+
+      <!-- Botón Hamburguesa (Mobile) -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menú de Navegación -->
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link fw-semibold px-3 active" href="#inicio">
+              <span class="nav-icon"></span>INICIO
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold px-3" href="#nosotros">
+              <span class="nav-icon"></span>PROCESO
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold px-3" href="#servicios">
+              <span class="nav-icon"></span>VENTAJAS
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold px-3" href="#vehiculos">
+              <span class="nav-icon"></span>PREGUNTAS
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold px-3" href="#frecuentes">
+              <span class="nav-icon"></span>COTIZACIÓN
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold px-3" href="#contacto">
+              <span class="nav-icon"></span>CONTACTO
+            </a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <a href="#ahora" class="btn btn-success fw-bold px-4 py-2">
+              <span class="nav-icon"></span>LLAMAR AHORA
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======= Ancla para INICIO ======= -->
+  <span class="section-anchor" id="inicio"></span>
+
+  <!-- ======= Sección Evaluación ======= -->
+  <section class="evaluation-section d-flex align-items-center text-white">
+    <div class="container-fluid">
+      <div class="row g-0 position-relative">
+
+        <!-- Overlay sombre para mejorar la legibilidad -->
+        <div class="evaluation-overlay position-absolute w-100 h-100"></div>
+
+        <!-- Columna izquierda: formulario -->
+        <div class="col-md-5 bg-dark-blue p-5 position-relative z-2">
+          <div class="text-center mb-3">
+            <button class="btn btn-danger w-100 mb-4 fw-bold text-uppercase shadow-lg">
+              !SOLICITA UNA TASACIÓN POR TELÉFONO AHORA MISMO!
+            </button>
+            <h2 class="fw-bold">EVALUACIÓN EN LÍNEA</h2>
+            <p>Rellena el formulario y recibe una oferta</p>
+          </div>
+
+          <form action="send_eval.php" method="POST" class="form-evaluation">
+            <div class="mb-3">
+              <input type="text" class="form-control shadow-sm" name="nombre" placeholder="Nombre" required>
+            </div>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <input type="email" class="form-control shadow-sm" name="email" placeholder="Correo electrónico"
+                  required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <input type="text" class="form-control shadow-sm" name="telefono" placeholder="Teléfono" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control shadow-sm" name="ciudad" placeholder="Ciudad" required>
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control shadow-sm" name="marca" placeholder="Marca" required>
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control shadow-sm" name="modelo" placeholder="Modelo" required>
+            </div>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <input type="number" class="form-control shadow-sm" name="kilometros" placeholder="Kilómetros" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <input type="number" class="form-control shadow-sm" name="anio" placeholder="Año" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <select class="custom-select-estado" name="estado" required>
+                <option value="">Estado</option>
+                <option value="Reserva de dominio">Reserva de dominio</option>
+                <option value="Embargo">Embargo</option>
+                <option value="Precinto">Precinto</option>
+                <option value="Otros">Otros</option>
+              </select>
+            </div>
+
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" required>
+              <label class="form-check-label">
+                Acepto la política de privacidad
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-success w-100 fw-bold text-uppercase shadow-lg">
+              Recibir evaluación
+            </button>
+          </form>
+        </div>
+
+        <!-- Columna derecha: imagen de fondo + texto -->
+        <div class="col-md-7 evaluation-bg-image position-relative d-flex align-items-center p-5">
+          <div class="text-start position-relative z-2">
+            <h6 class="text-uppercase fw-bold">¿Dónde puedo vender mi coche embargado?</h6>
+            <h1 class="fw-bold display-5 mb-4">¡Tenemos la solución!</h1>
+            <p class="lead">
+              En <strong>Vehículos de Embargo</strong>, ofrecemos un sistema
+              de evaluación en línea que te permite, completando rápidamente cada campo,
+              conocer al instante el valor de tu vehículo.
+            </p>
+            <p class="lead">
+              Evalúa tu coche ahora y descubre cómo
+              <strong>podemos superar cualquier oferta que hayas recibido.</strong>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ======= Ancla para NOSOTROS ======= -->
+  <span class="section-anchor" id="nosotros"></span>
+
+  <!-- ======= Sección: ¿Cómo vender tu coche con nosotros? ======= -->
+  <section class="process-section py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">¿Cómo vender tu coche con nosotros?</h2>
+
+      <div class="row g-5">
+        <!-- Columna izquierda -->
+        <div class="col-md-6">
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="assets/icons/contact.png" alt="Contacto" width="60">
+            </div>
+            <div>
+              <h5 class="fw-bold text-uppercase">Primer Contacto</h5>
+              <p>Manifiesta tu interés en vender tu coche a través de nuestra web, por teléfono o visitando nuestras
+                instalaciones.</p>
+            </div>
+          </div>
+
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="assets/icons/evaluation.png" alt="Evaluación preliminar" width="60">
+            </div>
+            <div>
+              <h5 class="fw-bold text-uppercase">Evaluación Preliminar</h5>
+              <p>Proporciona la información básica de tu vehículo: marca, modelo, año y estado general. Te enviaremos
+                una primera estimación.</p>
+            </div>
+          </div>
+
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="assets/icons/details.png" alt="Evaluación detallada" width="60">
+            </div>
+            <div>
+              <h5 class="fw-bold text-uppercase">Evaluación Detallada</h5>
+              <p>Programaremos una cita para una evaluación completa en persona. Nuestro equipo de expertos
+                inspeccionará el vehículo para determinar su valor exacto.</p>
+            </div>
+          </div>
+
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="assets/icons/offer.png" alt="Oferta personalizada" width="60">
+            </div>
+            <div>
+              <h5 class="fw-bold text-uppercase">Oferta Personalizada</h5>
+              <p>Tras la evaluación, te presentaremos una oferta justa y transparente por tu coche.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha -->
+        <div class="col-md-6">
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="assets/icons/documents.png" alt="Documentación" width="60">
+            </div>
+            <div>
+              <h5 class="fw-bold text-uppercase">Documentación</h5>
+              <p>Preparamos la documentación necesaria para la venta, incluyendo el contrato de compraventa y
+                transferencia de propiedad.</p>
+            </div>
+          </div>
+
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="assets/icons/contact1.png" alt="Contrato de venta" width="60">
+            </div>
+            <div>
+              <h5 class="fw-bold text-uppercase">Contrato de Venta</h5>
+              <p>Si aceptas la oferta, procederemos a finalizar el contrato de venta y firmar la documentación
+                necesaria.</p>
+            </div>
+          </div>
+
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="assets/icons/transfert.png" alt="Transferencia de propiedad" width="60">
+            </div>
+            <div>
+              <h5 class="fw-bold text-uppercase">Transferencia de Propiedad</h5>
+              <p>Nos encargamos de los trámites jurídicos necesarios para la transferencia de propiedad del vehículo a
+                nuestra empresa.</p>
+            </div>
+          </div>
+
+          <div class="d-flex mb-4">
+            <div class="me-3">
+              <img src="assets/icons/satisfaction.png" alt="Satisfacción" width="60">
+            </div>
+            <div>
+              <h5 class="fw-bold text-uppercase">Confirmación y Satisfacción</h5>
+              <p>Una vez completados todos los pasos, te enviaremos una confirmación de la transacción. Tu satisfacción
+                es nuestra prioridad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Ancla para SERVICIOS ======= -->
+  <span class="section-anchor" id="servicios"></span>
+
+  <section class="contact-hero text-white py-5">
+  <div class="container text-center">
+
+    <h1 class="fw-bold display-5 mb-4">
+      ¡Contáctanos para un precio justo!
+    </h1>
+
+    <a href="https://wa.me/34672313190"
+       class="btn hero-whatsapp-btn"
+       target="_blank">
+       <i class="bi bi-whatsapp"></i>
+       WhatsApp: 672 31 31 90
+    </a>
+
+    <!-- Reasons inside same section -->
+    <h2 class="fw-bold mt-5 mb-5 text-white">
+      ¿POR QUÉ ELEGIRNOS?
+    </h2>
+
+    <div class="row text-center g-4">
+
+      <div class="col-md-4">
+        <i class="bi bi-pencil-square reasons-icon"></i>
+        <h5 class="fw-bold mt-3">Evaluación en línea gratuita</h5>
+        <p>Obtén una estimación gratuita de tu vehículo en minutos.</p>
+      </div>
+
+      <div class="col-md-4">
+        <i class="bi bi-car-front-fill reasons-icon"></i>
+        <h5 class="fw-bold mt-3">Cualquier vehículo</h5>
+        <p>Compramos todo tipo de vehículos, independientemente de su estado.</p>
+      </div>
+
+      <div class="col-md-4">
+        <i class="bi bi-truck reasons-icon"></i>
+        <h5 class="fw-bold mt-3">Recogida incluida</h5>
+        <p>Nos encargamos de todo: recogida, trámites, transporte.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ======= Ancla para VEHÍCULOS ======= -->
+  <span class="section-anchor" id="vehiculos"></span>
+
+  <!-- ======= Sección: Preguntas Frecuentes ======= -->
+  <section class="faq-section py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5" style = "color: white">PREGUNTAS FRECUENTES</h2>
+
+      <div class="accordion" id="faqAccordion">
+        <!-- Pregunta 1 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+              ¿Qué documentos se requieren?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Para la tasación y compra de un vehículo embargado, se necesitan la documentación legal del vehículo
+              (permiso de circulación), identificación del propietario, informe de historial del vehículo y cualquier
+              documentación relacionada con el embargo.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pregunta 2 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              ¿Ofrecen garantías para los vehículos comprados?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Sí, para asegurar tu satisfacción, proporcionamos garantías limitadas en los vehículos comprados. Estas
+              garantías varían según el vehículo y están diseñadas para brindarte tranquilidad en tu venta.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pregunta 3 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              ¿Tienen un límite geográfico?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Nuestro servicio de compra y tasación de vehículos embargados se encuentra limitado a nivel nacional
+              dentro de España. No realizamos operaciones fuera de este territorio. Agradecemos tu comprensión.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pregunta 4 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="headingFour">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+              ¿Qué sucede si tiene daños?
+            </button>
+          </h2>
+          <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Lamentablemente, no compramos vehículos que presenten daños o requieran reparaciones. Nuestro enfoque se
+              centra en adquirir vehículos embargados en condiciones óptimas. Si tienes un vehículo en buenas
+              condiciones, estaremos encantados de ayudarte con la tasación y la compra.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pregunta 5 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="headingFive">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+              Diferencias entre embargado y no embargado
+            </button>
+          </h2>
+          <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Tasar un vehículo embargado implica considerar sus condiciones legales y valorar posibles restricciones.
+              Comprarlo involucra procedimientos legales adicionales y transferencia de propiedad afectada. En
+              contraste, un vehículo no embargado tiene menos complejidades legales en ambos procesos.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pregunta 6 -->
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="headingSix">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+              ¿Trabajan con distintos vehículos embargados?
+            </button>
+          </h2>
+          <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              En Vehículos de embargo, trabajamos con una amplia variedad de vehículos, abarcando desde automóviles y
+              camiones hasta tractores y más. Estamos comprometidos en brindar soluciones de tasación y compra para
+              distintos tipos de vehículos, adaptándonos a tus necesidades.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Ancla para FRECUENTES ======= -->
+  <span class="section-anchor" id="frecuentes"></span>
+
+  <!-- ======= Sección Llamada de Regreso ======= -->
+  <section class="callback-section">
+    <div class="container-fluid">
+      <div class="row g-0">
+
+        <!-- Columna izquierda - Formulario -->
+        <div class="col-lg-6 p-5 d-flex align-items-center justify-content-center">
+          <div class="callback-box">
+            <h2 class="fw-bold text-center mb-4">¿Te llamamos?</h2>
+            <p class="text-center mb-4">
+              ¿Quieres una estimación precisa de tu coche?
+              ¡Déjanos llamarte! Te propondremos una solución personalizada.
+            </p>
+
+            <form id="callbackForm" method="POST" action="send_contact.php">
+              <div class="row mb-3">
+                <div class="col-md-6 mb-3 mb-md-0">
+                  <input type="text" name="nombre" placeholder="Nombre" required class="callback-input"
+                    oninput="validateField(this)">
+                  <div class="error-message" id="nombre-error"></div>
+                </div>
+                <div class="col-md-6">
+                  <input type="tel" name="telefono" placeholder="Teléfono" required class="callback-input"
+                    oninput="validatePhone(this)">
+                  <div class="error-message" id="telefono-error"></div>
+                </div>
+              </div>
+
+              <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="privacyCheck" name="privacy" required>
+                <label class="form-check-label" for="privacyCheck">
+                  Acepto la Política de privacidad.
+                </label>
+                <div class="error-message" id="privacy-error"></div>
+              </div>
+
+              <p class="small mb-4">
+                Tu información será utilizada para responder a tu solicitud,
+                conforme al RGPD. Ningún dato será compartido sin tu consentimiento.
+              </p>
+
+              <button type="submit" class="btn btn-dark btn-lg w-100" id="submitBtn">
+                Solicitar llamada
+              </button>
+
+              <!-- Spinner de chargement -->
+              <div class="text-center mt-3" id="loadingSpinner" style="display: none;">
+                <div class="spinner-border text-success" role="status">
+                  <span class="visually-hidden">Cargando...</span>
+                </div>
+                <p class="mt-2">Enviando solicitud...</p>
+              </div>
+            </form>
+
+            <div class="alert alert-success mt-3" id="successMessage" style="display: none;">
+              ✔ Tu envío se ha realizado con éxito. Te contactaremos pronto.
+            </div>
+
+            <div class="alert alert-danger mt-3" id="errorMessage" style="display: none;">
+              ❌ Ha ocurrido un error. Por favor, inténtalo de nuevo.
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha - Imagen + Logo + Texto -->
+        <div class="col-lg-6 callback-image position-relative d-flex align-items-center justify-content-center">
+          <div class="callback-overlay-text text-center">
+            <img src="assets/images/logo.png" alt="Logo" class="logo-img mb-3" height="120" width="120">
+            <h1 class="fw-bold display-5 text-white">VEHÍCULOS DE</h1>
+            <h1 class="fw-bold display-3 text-white">EMBARGO</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Ancla para CONTACTO ======= -->
+  <span class="section-anchor" id="contacto"></span>
+
+  <!-- ======= Sección Formulario de Contacto ======= -->
+  <section class="contact-form-section py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <!-- Columna izquierda: Formulario de contacto -->
+        <div class="col-lg-8 mb-5 mb-lg-0">
+          <h2 class="fw-bold mb-4">Envía tu mensaje</h2>
+          <p class="mb-4">Rellena el formulario y te responderemos lo antes posible</p>
+
+          <form action="send_contact.php" method="POST" class="contact-form">
+            <div class="row mb-3">
+              <div class="col-md-6 mb-3">
+                <label for="nombre" class="form-label fw-semibold">Nombre *</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="email" class="form-label fw-semibold">Email *</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+              </div>
+            </div>
+
+            <div class="row mb-3">
+              <div class="col-md-6 mb-3">
+                <label for="telefono" class="form-label fw-semibold">Teléfono *</label>
+                <input type="tel" class="form-control" id="telefono" name="telefono" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="asunto" class="form-label fw-semibold">Asunto</label>
+                <input type="text" class="form-control" id="asunto" name="asunto">
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="mensaje" class="form-label fw-semibold">Mensaje *</label>
+              <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="privacidad" required>
+              <label class="form-check-label" for="privacidad">
+                He leído y acepto la política de privacidad
+              </label>
+            </div>
+
+            <div class="mb-4">
+              <p class="small text-muted">
+                La comunicación enviada quedará incorporada a un fichero del que es responsable Vehículos de Embargo con
+                la finalidad de atender su solicitud, siempre de acuerdo al Reglamento (UE) 2018/679 (RGPD), la Ley
+                Orgánica 3/2018 (LOPDGDD) y el Real Decreto 1720/2007 de desarrollo de la LOPD, sobre protección de
+                datos. Sus datos no se comunicarán a terceros, excepto por obligación legal, y se mantendrán mientras no
+                solicite su cancelación.
+              </p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg px-5">Enviar mensaje</button>
+          </form>
+        </div>
+
+        <!-- Columna derecha: Información de contacto -->
+        <div class="col-lg-4">
+          <div class="contact-info-box bg-dark-blue text-white p-4 rounded h-100">
+            <h3 class="fw-bold mb-4">DATOS DE CONTACTO</h3>
+
+            <div class="mb-4">
+              <h4 class="fw-bold mb-2">Teléfono</h4>
+              <p class="fs-4 fw-bold mb-0">672 31 31 90</p>
+            </div>
+
+            <div class="mb-4">
+              <h4 class="fw-bold mb-2">Email</h4>
+              <p class="fs-5">
+                <a href="mailto:info@vendermicocheconembargo.com" class="text-white text-decoration-none">
+                  info@vendermicocheconembargo.com
+                </a>
+              </p>
+            </div>
+
+            <div class="mb-4">
+              <h4 class="fw-bold mb-2">Contacto directo</h4>
+              <div class="d-flex gap-3">
+                <a href="tel:672313190"
+                  class="btn btn-success d-flex align-items-center justify-content-center gap-2 flex-grow-1">
+                  <i class="bi bi-telephone-fill"></i>
+                  LLAMAR
+                </a>
+                <a href="https://wa.me/34672313190" target="_blank"
+                  class="btn btn-success d-flex align-items-center justify-content-center gap-2 flex-grow-1">
+                  <i class="bi bi-whatsapp"></i>
+                  WHATSAPP
+                </a>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-4 border-top">
+              <h5 class="fw-bold mb-3">Horario de atención</h5>
+              <p class="mb-1">Lunes a Sábado: 8:00 - 20:00</p>
+              <p class="mb-0">Domingo: Cerrado</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Ancla para AHORA ======= -->
+  <span class="section-anchor" id="ahora"></span>
+
+  <!-- ======= Footer ======= -->
+  <footer class="footer-section bg-dark text-white py-4">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Copyright y enlaces -->
+        <div class="col-md-6 mb-3 mb-md-0">
+          <div class="d-flex flex-column flex-md-row align-items-center gap-3">
+            <p class="mb-0">2023 © Vehículos de Embargo</p>
+            <div class="d-flex gap-3">
+              <a href="politica-privacidad.html" class="text-white text-decoration-none">Política de Privacidad</a>
+              <a href="politica-cookies.php" class="text-white text-decoration-none">Política de Cookies</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Iconos redes sociales -->
+        <div class="col-md-6 text-md-end">
+          <a href="#" class="text-white me-3">
+            <i class="bi bi-facebook fs-5"></i>
+          </a>
+          <a href="#" class="text-white me-3">
+            <i class="bi bi-twitter fs-5"></i>
+          </a>
+          <a href="#" class="text-white me-3">
+            <i class="bi bi-instagram fs-5"></i>
+          </a>
+          <a href="#" class="text-white">
+            <i class="bi bi-linkedin fs-5"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Línea de separación -->
+      <hr class="border-secondary my-4">
+      <!-- Villes avec paramètres cohérents -->
+      <div class="row">
+        <div class="col-12">
+          
+
+      <!-- Línea de separación -->
+      <hr class="border-secondary my-4">
+      <!-- Villes avec paramètres cohérents -->
+      <div class="row">
+        <div class="col-12">
+          <div class="footer-cities text-center">
+            <p class="mb-2">Vender coche embargado:
+              <a href="descripcion-ciudad.html?ciudad=alicante" class="city-link">Alicante</a> /
+              <a href="descripcion-ciudad.html?ciudad=valencia" class="city-link">Valencia</a> /
+              <a href="descripcion-ciudad.html?ciudad=denia" class="city-link">Denia</a> /
+              <a href="descripcion-ciudad.html?ciudad=barcelona" class="city-link">Barcelona</a> /
+              <a href="descripcion-ciudad.html?ciudad=madrid" class="city-link">Madrid</a> /
+              <a href="descripcion-ciudad.html?ciudad=murcia" class="city-link">Murcia</a> /
+              <!-- CHANGÉ: castellon au lieu de castellón -->
+              <a href="descripcion-ciudad.html?ciudad=castellon" class="city-link">Castellón</a> /
+              <a href="descripcion-ciudad.html?ciudad=asturias" class="city-link">Asturias</a> /
+              <!-- CHANGÉ: avila au lieu de avila -->
+              <a href="descripcion-ciudad.html?ciudad=avila" class="city-link">Ávila</a> /
+              <a href="descripcion-ciudad.html?ciudad=badajoz" class="city-link">Badajoz</a> /
+              <a href="descripcion-ciudad.html?ciudad=burgos" class="city-link">Burgos</a> /
+              <a href="descripcion-ciudad.html?ciudad=cuenca" class="city-link">Cuenca</a> /
+              <a href="descripcion-ciudad.html?ciudad=granada" class="city-link">Granada</a> /
+              <!-- CHANGÉ: leon au lieu de león -->
+              <a href="descripcion-ciudad.html?ciudad=leon" class="city-link">León</a> /
+              <a href="descripcion-ciudad.html?ciudad=lleida" class="city-link">Lleida</a> /
+              <a href="descripcion-ciudad.html?ciudad=lugo" class="city-link">Lugo</a> /
+              <!-- CHANGÉ: malaga au lieu de malaga -->
+              <a href="descripcion-ciudad.html?ciudad=malaga" class="city-link">Málaga</a> /
+              <a href="descripcion-ciudad.html?ciudad=salamanca" class="city-link">Salamanca</a> /
+              <a href="descripcion-ciudad.html?ciudad=teruel" class="city-link">Teruel</a> /
+              <a href="descripcion-ciudad.html?ciudad=segovia" class="city-link">Segovia</a> /
+              <a href="descripcion-ciudad.html?ciudad=elche" class="city-link">Elche</a> /
+              <!-- CHANGÉ: santa-pola au lieu de santa-pola -->
+              <a href="descripcion-ciudad.html?ciudad=santa-pola" class="city-link">Santa Pola</a> /
+              <a href="descripcion-ciudad.html?ciudad=elda" class="city-link">Elda</a> /
+              <a href="descripcion-ciudad.html?ciudad=crevillente" class="city-link">Crevillente</a> /
+              <a href="descripcion-ciudad.html?ciudad=torrevieja" class="city-link">Torrevieja</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        // Animation au scroll
+        document.addEventListener('DOMContentLoaded', function () {
+          // Observer pour les animations au scroll
+          const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+          };
+
+          const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('animated');
+              }
+            });
+          }, observerOptions);
+
+          // Appliquer aux éléments qui doivent s'animer au scroll
+          document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+          });
+
+          // Navbar scroll effect
+          window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+              navbar.classList.add('navbar-scrolled');
+            } else {
+              navbar.classList.remove('navbar-scrolled');
+            }
+          });
+
+          // Scroll progress bar
+          window.addEventListener('scroll', function () {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+
+            const progressBar = document.querySelector('.scroll-progress');
+            if (progressBar) {
+              progressBar.style.width = scrolled + "%";
+            }
+          });
+
+          // Add scroll progress bar to page
+          const progressBar = document.createElement('div');
+          progressBar.className = 'scroll-progress';
+          document.body.appendChild(progressBar);
+
+          // Custom cursor (optionnel)
+          if (window.innerWidth > 768) {
+            const cursor = document.createElement('div');
+            cursor.className = 'custom-cursor';
+            document.body.appendChild(cursor);
+
+            const cursorFollower = document.createElement('div');
+            cursorFollower.className = 'cursor-follower';
+            document.body.appendChild(cursorFollower);
+
+            document.addEventListener('mousemove', function (e) {
+              cursor.style.left = e.clientX + 'px';
+              cursor.style.top = e.clientY + 'px';
+
+              setTimeout(() => {
+                cursorFollower.style.left = e.clientX + 'px';
+                cursorFollower.style.top = e.clientY + 'px';
+              }, 100);
+            });
+
+            // Cursor hover effects
+            const hoverElements = document.querySelectorAll('a, button, .city-link');
+            hoverElements.forEach(el => {
+              el.addEventListener('mouseenter', () => {
+                cursor.style.transform = 'scale(1.5)';
+                cursor.style.borderColor = 'var(--accent-gold)';
+              });
+              el.addEventListener('mouseleave', () => {
+                cursor.style.transform = 'scale(1)';
+                cursor.style.borderColor = 'var(--accent-gold)';
+              });
+            });
+          }
+
+          // Stats counter animation
+          function animateStats() {
+            const statElements = document.querySelectorAll('.stat-number');
+            statElements.forEach(stat => {
+              const target = parseInt(stat.textContent);
+              let count = 0;
+              const increment = target / 100;
+              const timer = setInterval(() => {
+                count += increment;
+                if (count >= target) {
+                  count = target;
+                  clearInterval(timer);
+                }
+                stat.textContent = Math.floor(count) + '+';
+              }, 20);
+            });
+          }
+
+          // Observer pour les stats
+          const statsObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                animateStats();
+                statsObserver.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.5 });
+
+          const statsSection = document.querySelector('.reasons-section');
+          if (statsSection) {
+            statsObserver.observe(statsSection);
+          }
+
+          // Page load animation
+          document.body.classList.add('page-transition');
+
+          // Smooth scroll for anchor links
+          document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+              e.preventDefault();
+              const targetId = this.getAttribute('href');
+              if (targetId === '#') return;
+
+              const targetElement = document.querySelector(targetId);
+              if (targetElement) {
+                window.scrollTo({
+                  top: targetElement.offsetTop - 80,
+                  behavior: 'smooth'
+                });
+              }
+            });
+          });
+
+          // Form submission animation
+          document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function (e) {
+              const submitBtn = this.querySelector('button[type="submit"]');
+              if (submitBtn) {
+                submitBtn.innerHTML = '<span class="loading-spinner"></span> Enviando...';
+                submitBtn.disabled = true;
+              }
+            });
+          });
+        });
+        // script.js
+        document.addEventListener('DOMContentLoaded', function () {
+          // Initialiser les accordéons Bootstrap
+          initAccordions();
+
+          // Vérifier et corriger les problèmes d'accordéon
+          checkAccordionIssues();
+        });
+
+        function initAccordions() {
+          // Récupérer tous les boutons accordéon
+          const accordionButtons = document.querySelectorAll('.accordion-button');
+
+          accordionButtons.forEach(button => {
+            button.addEventListener('click', function (e) {
+              // Si Bootstrap n'est pas chargé, utiliser notre propre logique
+              if (typeof bootstrap === 'undefined') {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('data-bs-target');
+                const target = document.querySelector(targetId);
+
+                if (target) {
+                  // Fermer tous les autres accordéons
+                  document.querySelectorAll('.accordion-collapse').forEach(collapse => {
+                    if (collapse.id !== targetId.substring(1)) {
+                      collapse.classList.remove('show');
+                      collapse.previousElementSibling.querySelector('.accordion-button').classList.add('collapsed');
+                    }
+                  });
+
+                  // Basculer l'accordéon cliqué
+                  target.classList.toggle('show');
+                  this.classList.toggle('collapsed');
+                }
+              }
+            });
+          });
+        }
+
+        function checkAccordionIssues() {
+          // Vérifier les problèmes courants
+          const issues = [];
+
+          // 1. Vérifier les data-bs-target
+          document.querySelectorAll('[data-bs-target]').forEach(el => {
+            const target = el.getAttribute('data-bs-target');
+            if (!target.startsWith('#')) {
+              issues.push(`data-bs-target invalide: ${target}`);
+            } else if (!document.querySelector(target)) {
+              issues.push(`Cible non trouvée: ${target}`);
+            }
+          });
+
+          // 2. Vérifier les aria-controls
+          document.querySelectorAll('[aria-controls]').forEach(el => {
+            const controls = el.getAttribute('aria-controls');
+            if (!document.getElementById(controls)) {
+              issues.push(`Élément contrôlé non trouvé: ${controls}`);
+            }
+          });
+
+          // 3. Vérifier les data-bs-parent
+          document.querySelectorAll('[data-bs-parent]').forEach(el => {
+            const parent = el.getAttribute('data-bs-parent');
+            if (!document.querySelector(parent)) {
+              issues.push(`Parent non trouvé: ${parent}`);
+            }
+          });
+
+          if (issues.length > 0) {
+            console.warn('Problèmes détectés avec les accordéons:', issues);
+          }
+        }
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+          var menu = document.getElementById('menu-mobile');
+          menu.classList.toggle('show');
+        });
+      </script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+      <!-- Vos scripts personnalisés -->
+      <script>
+        // Animation au scroll
+        document.addEventListener('DOMContentLoaded', function () {
+          // Votre code existant...
+        });
+
+        // script.js
+        document.addEventListener('DOMContentLoaded', function () {
+          // Initialiser les accordéons Bootstrap
+          initAccordions();
+
+          // Vérifier et corriger les problèmes d'accordéon
+          checkAccordionIssues();
+        });
+      </script>
+      <script>
+        // Gestion des messages de succès/erreur
+        document.addEventListener('DOMContentLoaded', function () {
+          const urlParams = new URLSearchParams(window.location.search);
+
+          if (urlParams.has('success')) {
+            const successType = urlParams.get('success');
+            let message = '';
+
+            if (successType === '1') {
+              message = '✅ Evaluación enviada con éxito. Te contactaremos pronto.';
+            } else if (successType === '2') {
+              message = '✅ Mensaje enviado con éxito. Te responderemos en breve.';
+            }
+
+            if (message) {
+              showNotification(message, 'success');
+            }
+          }
+
+          if (urlParams.has('error')) {
+            showNotification('❌ Error al enviar el formulario. Intenta nuevamente.', 'error');
+          }
+
+          // Validation des formulaires
+          document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function (e) {
+              const requiredFields = this.querySelectorAll('[required]');
+              let isValid = true;
+
+              requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                  field.style.borderColor = 'red';
+                  isValid = false;
+                } else {
+                  field.style.borderColor = '';
+                }
+              });
+
+              if (!isValid) {
+                e.preventDefault();
+                showNotification('❌ Por favor, completa todos los campos requeridos.', 'error');
+              }
+            });
+          });
+        });
+
+        function showNotification(message, type) {
+          // Créer notification
+          const notification = document.createElement('div');
+          notification.className = `notification ${type}`;
+          notification.innerHTML = `
+        <div class="notification-content">
+            <span>${message}</span>
+            <button onclick="this.parentElement.parentElement.remove()">×</button>
+        </div>
+    `;
+
+          // Styles
+          notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: ${type === 'success' ? '#28a745' : '#dc3545'};
+        color: white;
+        padding: 15px 20px;
+        border-radius: 5px;
+        z-index: 9999;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        animation: slideIn 0.3s ease-out;
+    `;
+
+          document.body.appendChild(notification);
+
+          // Auto-supprimer après 5 secondes
+          setTimeout(() => {
+            if (notification.parentNode) {
+              notification.remove();
+            }
+          }, 5000);
+        }
+      </script>
+      <script>
+        // Fonction de validation de champ
+        function validateField(input) {
+          const errorElement = document.getElementById(input.name + '-error');
+
+          if (input.value.trim() === '') {
+            input.classList.add('error');
+            input.classList.remove('valid');
+            errorElement.textContent = 'Este campo es obligatorio';
+            return false;
+          } else {
+            input.classList.remove('error');
+            input.classList.add('valid');
+            errorElement.textContent = '';
+            return true;
+          }
+        }
+
+        // Fonction de validation de téléphone
+        function validatePhone(input) {
+          const errorElement = document.getElementById('telefono-error');
+          const phoneRegex = /^[+]?[(]?[0-9]{1,4}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$/;
+
+          if (input.value.trim() === '') {
+            input.classList.add('error');
+            input.classList.remove('valid');
+            errorElement.textContent = 'El teléfono es obligatorio';
+            return false;
+          } else if (!phoneRegex.test(input.value.trim())) {
+            input.classList.add('error');
+            input.classList.remove('valid');
+            errorElement.textContent = 'Formato de teléfono inválido';
+            return false;
+          } else {
+            input.classList.remove('error');
+            input.classList.add('valid');
+            errorElement.textContent = '';
+            return true;
+          }
+        }
+
+        // Validation du checkbox
+        function validateCheckbox() {
+          const checkbox = document.getElementById('privacyCheck');
+          const errorElement = document.getElementById('privacy-error');
+
+          if (!checkbox.checked) {
+            errorElement.textContent = 'Debes aceptar la política de privacidad';
+            return false;
+          } else {
+            errorElement.textContent = '';
+            return true;
+          }
+        }
+
+        // Validation complète du formulaire
+        function validateForm() {
+          const nombre = document.querySelector('input[name="nombre"]');
+          const telefono = document.querySelector('input[name="telefono"]');
+
+          const isNombreValid = validateField(nombre);
+          const isTelefonoValid = validatePhone(telefono);
+          const isPrivacyValid = validateCheckbox();
+
+          return isNombreValid && isTelefonoValid && isPrivacyValid;
+        }
+
+        // Envoi du formulaire avec AJAX
+        document.getElementById('callbackForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          if (!validateForm()) {
+            return;
+          }
+
+          // Afficher le spinner
+          document.getElementById('loadingSpinner').style.display = 'block';
+          document.getElementById('submitBtn').disabled = true;
+          document.getElementById('successMessage').style.display = 'none';
+          document.getElementById('errorMessage').style.display = 'none';
+
+          // Récupérer les données du formulaire
+          const formData = new FormData(this);
+
+          // Envoyer les données avec AJAX
+          fetch('send_contact.php', {
+            method: 'POST',
+            body: formData
+          })
+            .then(response => response.json())
+            .then(data => {
+              // Cacher le spinner
+              document.getElementById('loadingSpinner').style.display = 'none';
+              document.getElementById('submitBtn').disabled = false;
+
+              if (data.success) {
+                // Afficher message de succès
+                document.getElementById('successMessage').style.display = 'block';
+                document.getElementById('errorMessage').style.display = 'none';
+
+                // Réinitialiser le formulaire
+                document.getElementById('callbackForm').reset();
+
+                // Supprimer les classes de validation
+                document.querySelectorAll('.callback-input').forEach(input => {
+                  input.classList.remove('valid', 'error');
+                });
+
+                // Supprimer les messages d'erreur
+                document.querySelectorAll('.error-message').forEach(el => {
+                  el.textContent = '';
+                });
+
+                // Faire défiler vers le message de succès
+                document.getElementById('successMessage').scrollIntoView({
+                  behavior: 'smooth',
+                  block: 'center'
+                });
+              } else {
+                // Afficher message d'erreur
+                document.getElementById('errorMessage').style.display = 'block';
+                document.getElementById('successMessage').style.display = 'none';
+                document.getElementById('errorMessage').textContent = data.message || '❌ Ha ocurrido un error. Por favor, inténtalo de nuevo.';
+              }
+            })
+            .catch(error => {
+              // Cacher le spinner
+              document.getElementById('loadingSpinner').style.display = 'none';
+              document.getElementById('submitBtn').disabled = false;
+
+              // Afficher message d'erreur
+              document.getElementById('errorMessage').style.display = 'block';
+              document.getElementById('successMessage').style.display = 'none';
+              document.getElementById('errorMessage').textContent = '❌ Error de conexión. Por favor, inténtalo de nuevo.';
+              console.error('Error:', error);
+            });
+        });
+
+        // Validation en temps réel
+        document.querySelectorAll('.callback-input').forEach(input => {
+          input.addEventListener('blur', function () {
+            if (this.name === 'telefono') {
+              validatePhone(this);
+            } else {
+              validateField(this);
+            }
+          });
+        });
+
+        document.getElementById('privacyCheck').addEventListener('change', function () {
+          validateCheckbox();
+        });
+        document.addEventListener('DOMContentLoaded', function () {
+          // Navbar scroll effect
+          window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+              navbar.classList.add('navbar-scrolled');
+            } else {
+              navbar.classList.remove('navbar-scrolled');
+            }
+          });
+        });
+      </script>
+
+      <style>
+        @keyframes slideIn {
+          from {
+            transform: translateX(100%);
+            opacity: 0;
+          }
+
+          to {
+            transform: translateX(0);
+            opacity: 1;
+          }
+        }
+
+        .notification button {
+          background: none;
+          border: none;
+          color: white;
+          font-size: 20px;
+          cursor: pointer;
+          margin-left: 15px;
+          padding: 0 5px;
+        }
+      </style>
+      <!-- ======= Boutons Flottants WhatsApp et Téléphone ======= -->
+      <div class="floating-buttons">
+        <!-- Bouton WhatsApp -->
+        <a href="https://wa.me/672313190" class="floating-button whatsapp-btn" target="_blank"
+          title="Contactar por WhatsApp">
+          <i class="bi bi-whatsapp"></i>
+          <span class="floating-label">WhatsApp</span>
+        </a>
+
+        <!-- Bouton Téléphone -->
+        <a href="tel:672313190" class="floating-button phone-btn" title="Llamar por teléfono">
+          <i class="bi bi-telephone-fill"></i>
+          <span class="floating-label">Llamar</span>
+        </a>
+      </div>
+
+      <!-- Supprimez la zone d'affichage de la description ci-dessous -->
+      <!-- <div id="city-description" ...></div> -->
+  </footer>
+
+</body>
+
+</html>
